@@ -1,5 +1,5 @@
 /*
- * Author: Krishna Vamshi
+ * Author: Ganta Ayush Narayana 
  * objective: Implementation of Pipeline MIPS32 processor 
  * Description: MIPS32 is the instruction set architecture of popular Reduced Instruction Set Architecture (RISC) processor. I will implement only for a small subset of the instruction (and some simplifying assumptions) using Verilog Design of the pipeline processor.
  */
